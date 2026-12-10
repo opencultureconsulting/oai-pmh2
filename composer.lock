@@ -1802,16 +1802,16 @@
         },
         {
             "name": "opencultureconsulting/updater",
-            "version": "v1.0.0",
+            "version": "v1.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/opencultureconsulting/composer-updater.git",
-                "reference": "ed3173799553d48deffeaf3fe5d7154592418a68"
+                "reference": "c5c8e2fc1db41dea2c4a4e11a6071e16b91f5d7c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/opencultureconsulting/composer-updater/zipball/ed3173799553d48deffeaf3fe5d7154592418a68",
-                "reference": "ed3173799553d48deffeaf3fe5d7154592418a68",
+                "url": "https://api.github.com/repos/opencultureconsulting/composer-updater/zipball/c5c8e2fc1db41dea2c4a4e11a6071e16b91f5d7c",
+                "reference": "c5c8e2fc1db41dea2c4a4e11a6071e16b91f5d7c",
                 "shasum": ""
             },
             "require": {
@@ -1878,7 +1878,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-24T11:29:59+00:00"
+            "time": "2026-12-04T20:39:49+00:00"
         },
         {
             "name": "psr/cache",
