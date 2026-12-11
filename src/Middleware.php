@@ -210,7 +210,6 @@ abstract class Middleware extends AbstractMiddleware
             $datestamp = $this->arguments[$parameter] ?? '';
             if (strlen($datestamp) === 10) {
                 /** @psalm-suppress InvalidPropertyAssignmentValue */
-                /** @phpstan-ignore assign.propertyType */
                 $this->arguments[$parameter] = $datestamp . $suffix;
             }
         }
